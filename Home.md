@@ -3,7 +3,7 @@
 Hello and welcome to the TDRPlayTime Wiki. In this Wiki you can find everything you need when you use this plugin. For example you can find an extensive explanation of the commands this plugin uses or permissions you need to set. Also there is a quick guide you can use when you want to set up this plugin.
 
 ---------------
-
+## Support
 ### 1. Wiki
 Right now you are on the TDRPlaytime Wiki. This Wiki is the place to find the most (if not all) information about this plugin. So you can find information about the installation, setup, how to set rewards, how to change the language and way more. So please read the pages regarding your questions before you ask us questions.
 
