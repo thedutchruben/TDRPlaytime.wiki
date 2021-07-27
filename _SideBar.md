@@ -1,7 +1,7 @@
 # Contents
 
-* Home
-  * Support
+* [Home](https://github.com/thedutchruben/TDRPlaytime/wiki)
+  * [Support](https://github.com/thedutchruben/TDRPlaytime/wiki#Support)
   * Initial Setup
 * [Commands](https://github.com/thedutchruben/TDRPlaytime/wiki/Commands)
 * Permissions
