@@ -1,2 +1,3 @@
 * Home
   * Support
+  * Initial Setup
