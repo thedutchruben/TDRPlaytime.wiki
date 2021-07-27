@@ -1,0 +1,1 @@
+Welcome to the PlaceHolderAPI and API page!
