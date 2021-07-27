@@ -4,4 +4,6 @@ Hello and welcome to the TDRPlayTime Wiki. In this Wiki you can find everything 
 
 ---------------
 
-Welcome to the TDRPlaytime wiki!
+1. dd
+2. Discord
+There is a public Discord server which can be used for all players who use my plugin. You can [click here](https://discord.gg/zKhDa5j3) if you would like to join the server.
