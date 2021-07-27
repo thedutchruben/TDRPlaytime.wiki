@@ -3,7 +3,7 @@
 * Home
   * Support
   * Initial Setup
-* Commands
+* [Commands](https://github.com/thedutchruben/TDRPlaytime/wiki/Commands)
 * Permissions
 * Rewards
 * Language
