@@ -8,3 +8,5 @@
 * Rewards
 * Language
 * PlaceHolderAPI and API
+  * PlaceHolderAPI
+  * API
