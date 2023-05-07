@@ -1,3 +1,4 @@
+![placeholderbanner](https://i.gyazo.com/8cddc62f289dbfcde5b01fc123c3ef49.png)
 ## PlaceHolderAPI
 TDRPlaytime also gives you access to the collected data so you can use it with other plugins. So this plugin is an expansion to the PlaceHolderApi. You can use the following data:
 
@@ -15,6 +16,10 @@ TDRPlaytime also gives you access to the collected data so you can use it with o
 | %tdrplaytime_top_time_{1-10}_minutes% | Shows the number of minutes the top player has played |
 | %tdrplaytime_top_time_{1-10}_hours% | Shows the number of hours the top player has played |
 | %tdrplaytime_top_time_{1-10}_days% | Shows the number of days the top player has played |
+
+***
+
+![apibanner](https://i.gyazo.com/4dd5fe6069cdb015e80fcf3400466c2a.png)
 
 ## API
 This plugin also gives you two events you can listen to. These events can be used in your own plugins.
