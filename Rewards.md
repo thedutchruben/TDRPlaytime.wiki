@@ -8,4 +8,5 @@ You have two possibilities to give your players rewards, namely:
 * /milestone addItemToMilestone : give the player at a certain time point the item you are holding
 * /milestone addCommandToMilestone : give the player at a certain time point the result of a command (e.g., crate keys or a specific chat colour).
 It is possible to give players per milestone multiple items or commands. For example, it is possible to give players 5 different items (for example, a gear set together some food) by performing the addItemToMilestone command multiple times. 
+
 You can read more about the commands [here](https://github.com/thedutchruben/TDRPlaytime/wiki/Commands#milestone-commands).
