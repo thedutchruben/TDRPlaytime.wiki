@@ -3,13 +3,13 @@
 ## Playtime commands
 | Command  | Explanation |
 | ------------- | ------------- |
-| /playtime  | Content Cell  |
-| /playtime top  | Content Cell  |
-| /playtime reset | |
-| /playtime set <username> <time in seconds> | set a users time |
-| /playtime <playername/uuid> | see other user's online time |
+| /playtime  | See your playtime  |
+| /playtime top  | See the top 10 playtime  |
+| /playtime reset | Reset users time |
+| /playtime set <username> <time in seconds> | Set a users time |
+| /playtime <playername/uuid> | See other user's online time |
 | /playtime reload | Reload the plugin |
-| /playtime importPlaytime | this command imports the existing time in minecraft from all your players. <br /> <br /> WARNING: All playing time in the database will be overwritten |
+| /playtime importPlaytime | This command imports the existing time in Minecraft from all your players. <br /> <br /> WARNING: All playing time in the database will be overwritten |
 
 ## Milestone commands
 
