@@ -1,3 +1,5 @@
+![permissionbanner](https://proxy.spigotmc.org/12f098e932c444ae71373eb0d5e49ac8ff9f38e2?url=https%3A%2F%2Ffiles.thedutchruben.nl%2Fpublic%2F1627854507%2F19168729_small_3.png)
+
 ## Playtime permissions
 In the table down below, you can find the different playtime permissions.
 | Command  | Permission |
