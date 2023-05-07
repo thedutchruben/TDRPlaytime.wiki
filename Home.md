@@ -11,5 +11,3 @@ Right now you are on the home page of TDRPlaytime Wiki. This Wiki is the place t
 There is a public Discord server which can be used for all players who use my plugin. You can [click here](https://discord.gg/6UwX6UKTpw) if you would like to join the server. Of course it is a community Discord server so you can chat here with other people. Moreover it is possible to make a Discord ticket there if you have issues or questions about the playtime plugin.
 
 ---------------
-
-# Initial Setup
