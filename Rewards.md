@@ -1,3 +1,5 @@
+![rewardsbanner](https://i.gyazo.com/220d9231ddf4762b77c348bfbd20c407.png)
+
 This plugin makes use of milestones. The milestones make use of the player’s playtime. You, as the server owner, can choose different time points when the player will receive a reward. For example, the players can receive 10 gold when they have four hours of online time.
 
 The time points used in milestones must be entered in **seconds**. It is possible to give any rewards in the form of items and even commands. The commands will be executed in the console for the player name. You can use the placeholder %playername% in the command and for the UUID %playeruuid%.
