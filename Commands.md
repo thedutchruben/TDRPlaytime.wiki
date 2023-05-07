@@ -12,4 +12,14 @@
 | /playtime importPlaytime | This command imports the existing time in Minecraft from all your players. <br /> <br /> WARNING: All playing time in the database will be overwritten |
 
 ## Milestone commands
-
+| Command  | Explanation |
+| ------------- | ------------- |
+| /milestone create <name> <time in seconds> | Create a milestone |
+| /milestone list | Show a list with all the milestones |
+| /milestone remove <milestone> | Remove the milestone |
+| /milestone info <milestone> | show information and edit options of a milestone |
+| /milestone addItemToMilestone <milestone> | Add the item in your main hand to the milestone |
+| /milestone addCommandToMilestone <milestone> <string> | Add a command that will be executed by the console to the milestone. To use a longer command, you must enclose the command in quotes ("give %playername% apple 64") |
+| /milestone togglefirework <milestone> | Toggles the firework for a milestone |
+| /milestone setfireworkamount <milestone> <amount> | Set the amount of fireworks that the milestone will fire |
+| /milestone setfireworkdelay <milestone> <time in seconds> | Set the time between fireworks |
