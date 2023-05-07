@@ -17,3 +17,7 @@ TDRPlaytime also gives you access to the collected data so you can use it with o
 | %tdrplaytime_top_time_{1-10}_days% | Shows the number of days the top player has played |
 
 ## API
+This plugin also gives you two events you can listen to. These events can be used in your own plugins.
+* PlayTimeCheckEvent is executed every time there is a check.
+* PlayTimeUpdatePlayerEvent runs on every player. When the playtime is updated at this event, you can request the old time and the new time of the player.
+To use the API I recommend to use [this](https://jitpack.io/#TheDutchRuben/TDRPlaytime/1.9) Maven repo.
