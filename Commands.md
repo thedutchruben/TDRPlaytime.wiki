@@ -23,3 +23,16 @@
 | /milestone togglefirework <milestone> | Toggles the firework for a milestone |
 | /milestone setfireworkamount <milestone> <amount> | Set the amount of fireworks that the milestone will fire |
 | /milestone setfireworkdelay <milestone> <time in seconds> | Set the time between fireworks |
+
+## Repeating milestone commands
+| Command  | Explanation |
+| ------------- | ------------- |
+| /repeatingmilestone create <name> <time in seconds> | Create a repeatingmilestone |
+| /repeatingmilestone list | Show a list with all the repeatingmilestones |
+| /repeatingmilestone remove <repeatingmilestone> | Remove the repeatingmilestone |
+| /repeatingmilestone info <repeatingmilestone> | show information and edit options of a repeatingmilestone |
+| /repeatingmilestone addItemToMilestone <repeatingmilestone> | Add the item in your main hand to the repeatingmilestone |
+| /repeatingmilestone addCommandToMilestone <repeatingmilestone> <string> | Add a command that will be executed by the console to the repeatingmilestone. To use a longer command, you must enclose the command in quotes ("give %playername% apple 64") |
+| /repeatingmilestone togglefirework <repeatingmilestone> | Toggles the firework for a repeatingmilestone |
+| /repeatingmilestone setfireworkamount <repeatingmilestone> <amount> | Set the amount of firework that the repeatingmilestone will fire |
+| /repeatingmilestone setfireworkdelay <repeatingmilestone> <time in seconds> | Set the time between fireworks |
