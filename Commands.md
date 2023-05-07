@@ -1,6 +1,7 @@
 ![commandbanner](https://i.gyazo.com/76754a9ebba27f242fd210976f551014.png)
 
 ## Playtime commands
+In the table down below, you can find the different playtime commands. To switch specific commands on or off, you can change the permission of that group.
 | Command  | Explanation |
 | ------------- | ------------- |
 | /playtime  | See your playtime  |
@@ -12,6 +13,7 @@
 | /playtime importPlaytime | This command imports the existing time in Minecraft from all your players. <br /> <br /> WARNING: All playing time in the database will be overwritten |
 
 ## Milestone commands
+In the table down below, you can find the different milestone commands. To switch specific commands on or off, you can change the permission of that group.
 | Command  | Explanation |
 | ------------- | ------------- |
 | /milestone create <name> <time in seconds> | Create a milestone |
@@ -25,6 +27,7 @@
 | /milestone setfireworkdelay <milestone> <time in seconds> | Set the time between fireworks |
 
 ## Repeating milestone commands
+In the table down below, you can find the different repeating milestone commands. To switch specific commands on or off, you can change the permission of that group.
 | Command  | Explanation |
 | ------------- | ------------- |
 | /repeatingmilestone create <name> <time in seconds> | Create a repeatingmilestone |
